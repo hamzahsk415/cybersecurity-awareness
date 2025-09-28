@@ -1,0 +1,202 @@
+{% extends "base.html" %}
+
+{% block title %}Cybersecurity Quiz - Test Your Knowledge{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1>Cybersecurity Knowledge Quiz</h1>
+        <p>Test your understanding of cybersecurity concepts and learn from your results</p>
+    </div>
+</section>
+
+<!-- Quiz Introduction -->
+<section class="quiz-intro">
+    <div class="container">
+        <div class="intro-content">
+            <div class="intro-text">
+                <h2>Why Take This Quiz?</h2>
+                <p>This interactive quiz is designed to help you assess your current cybersecurity knowledge and identify areas for improvement. The questions cover real-world scenarios that students commonly encounter.</p>
+                
+                <div class="quiz-benefits">
+                    <h3>What You'll Learn:</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> How well you can identify phishing attempts</li>
+                        <li><i class="fas fa-check"></i> Your understanding of password security</li>
+                        <li><i class="fas fa-check"></i> Knowledge of social engineering tactics</li>
+                        <li><i class="fas fa-check"></i> Awareness of mobile device security</li>
+                        <li><i class="fas fa-check"></i> General online safety practices</li>
+                    </ul>
+                </div>
+                
+                <div class="quiz-instructions">
+                    <h3>Instructions:</h3>
+                    <ul>
+                        <li>The quiz takes approximately 10-15 minutes to complete</li>
+                        <li>Read each question carefully before selecting your answer</li>
+                        <li>You'll receive immediate feedback on your responses</li>
+                        <li>At the end, you'll get personalized recommendations for improvement</li>
+                        <li>Feel free to retake the quiz after studying the resources</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="intro-stats">
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <h4>2,547</h4>
+                    <p>Students tested</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>78%</h4>
+                    <p>Average improvement</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-clock"></i>
+                    <h4>12 min</h4>
+                    <p>Average time</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Quiz Embed Section -->
+<section class="quiz-embed">
+    <div class="container">
+        <div class="quiz-container">
+            <div class="quiz-header">
+                <h2>Interactive Cybersecurity Quiz</h2>
+                <p>Click "Start Quiz" below to begin. Make sure you have a stable internet connection.</p>
+            </div>
+            
+            <!-- Google Form Embed (Replace with actual form URL) -->
+            <div class="form-container">
+                <iframe 
+                    src="https://docs.google.com/forms/d/e/1FAIpQLScopsVmO77-JGUQr6ZLp9e4yAha1dTYmGEpQ-mgrWdwuuiq9w/viewform?usp=dialog" 
+                    width="100%" 
+                    height="800" 
+                    frameborder="0" 
+                    marginheight="0" 
+                    marginwidth="0"
+                    title="Cybersecurity Knowledge Quiz">
+                    Loading quiz...
+                </iframe>
+                
+                <!-- Fallback content if iframe doesn't load -->
+                <div class="iframe-fallback" style="display: none;">
+                    <div class="fallback-content">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h3>Quiz Loading Issue</h3>
+                        <p>If the quiz doesn't appear above, you can access it directly using the link below:</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdExampleQuizURL/viewform" 
+                           target="_blank" 
+                           class="btn btn-primary">
+                            <i class="fas fa-external-link-alt"></i>
+                            Open Quiz in New Window
+                        </a>
+                        
+                        <div class="troubleshooting">
+                            <h4>Troubleshooting Tips:</h4>
+                            <ul>
+                                <li>Make sure JavaScript is enabled in your browser</li>
+                                <li>Try refreshing the page</li>
+                                <li>Disable ad blockers for this site</li>
+                                <li>Try using a different browser</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Post-Quiz Resources -->
+<section class="post-quiz-resources">
+    <div class="container">
+        <h2>After Taking the Quiz</h2>
+        <div class="post-quiz-grid">
+            <div class="resource-card">
+                <i class="fas fa-book-open"></i>
+                <h3>Review Resources</h3>
+                <p>Based on your quiz results, review our comprehensive cybersecurity resources to strengthen weak areas.</p>
+                <a href="{{ url_for('resources') }}" class="btn btn-outline">View Resources</a>
+            </div>
+            
+            <div class="resource-card">
+                <i class="fas fa-users"></i>
+                <h3>Share with Friends</h3>
+                <p>Help spread cybersecurity awareness by sharing this quiz with your classmates and friends.</p>
+                <div class="share-buttons">
+                    <button onclick="shareQuiz('facebook')" class="share-btn facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </button>
+                    <button onclick="shareQuiz('twitter')" class="share-btn twitter">
+                        <i class="fab fa-twitter"></i>
+                    </button>
+                    <button onclick="shareQuiz('linkedin')" class="share-btn linkedin">
+                        <i class="fab fa-linkedin-in"></i>
+                    </button>
+                    <button onclick="shareQuiz('copy')" class="share-btn copy">
+                        <i class="fas fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="resource-card">
+                <i class="fas fa-comments"></i>
+                <h3>Get Help</h3>
+                <p>Have questions about cybersecurity or need personalized advice? Contact us for support.</p>
+                <a href="{{ url_for('contact') }}" class="btn btn-outline">Contact Us</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Quiz Feedback Section -->
+<section class="quiz-feedback">
+    <div class="container">
+        <div class="feedback-form-container">
+            <h2>Help Us Improve</h2>
+            <p>Your feedback helps us create better educational content. Let us know about your quiz experience.</p>
+            
+            <form id="quizFeedbackForm" class="feedback-form">
+                <div class="form-group">
+                    <label for="difficulty">How was the quiz difficulty?</label>
+                    <select id="difficulty" name="difficulty" required>
+                        <option value="">Select difficulty level</option>
+                        <option value="too-easy">Too Easy</option>
+                        <option value="just-right">Just Right</option>
+                        <option value="too-hard">Too Hard</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="most-helpful">Which topic was most helpful to learn about?</label>
+                    <select id="most-helpful" name="most-helpful">
+                        <option value="">Select a topic</option>
+                        <option value="phishing">Phishing Awareness</option>
+                        <option value="passwords">Password Security</option>
+                        <option value="malware">Malware Protection</option>
+                        <option value="social-engineering">Social Engineering</option>
+                        <option value="general-safety">General Online Safety</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="suggestions">Suggestions for improvement:</label>
+                    <textarea id="suggestions" name="suggestions" rows="4" placeholder="What additional topics would you like to see covered?"></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-paper-plane"></i>
+                    Submit Feedback
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+{% endblock %}

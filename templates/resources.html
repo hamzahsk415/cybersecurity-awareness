@@ -1,0 +1,353 @@
+{% extends "base.html" %}
+
+{% block title %}Resources - Cybersecurity Awareness for Students{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1>Cybersecurity Resources</h1>
+        <p>Comprehensive guides and tools to help you stay safe online</p>
+    </div>
+</section>
+
+<!-- Main Content -->
+<section class="resources-content">
+    <div class="container">
+        <!-- Phishing Section -->
+        <div class="resource-section">
+            <div class="section-header">
+                <div class="section-icon">
+                    <i class="fas fa-fish"></i>
+                </div>
+                <div>
+                    <h2>Understanding Phishing</h2>
+                    <p>Learn to identify and avoid fraudulent attempts to steal your information</p>
+                </div>
+            </div>
+            
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3>What is Phishing?</h3>
+                    <p>Phishing is a cybercrime where attackers impersonate legitimate organizations to trick you into providing sensitive information like passwords, credit card numbers, or Social Security numbers.</p>
+                    
+                    <h4>Common Phishing Methods:</h4>
+                    <ul>
+                        <li><strong>Email Phishing:</strong> Fake emails appearing to be from banks, schools, or popular services</li>
+                        <li><strong>SMS Phishing (Smishing):</strong> Fraudulent text messages with malicious links</li>
+                        <li><strong>Voice Phishing (Vishing):</strong> Phone calls from fake representatives</li>
+                        <li><strong>Social Media Phishing:</strong> Fake messages or posts on social platforms</li>
+                    </ul>
+                </div>
+                
+                <div class="content-card">
+                    <h3>How to Spot Phishing</h3>
+                    <div class="warning-signs">
+                        <h4>🚩 Red Flags to Watch For:</h4>
+                        <ul>
+                            <li>Urgent language like "Act now!" or "Account will be closed!"</li>
+                            <li>Requests for sensitive information via email</li>
+                            <li>Misspelled URLs or suspicious email addresses</li>
+                            <li>Generic greetings like "Dear Customer" instead of your name</li>
+                            <li>Unexpected attachments or links</li>
+                            <li>Threats of account suspension or legal action</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="content-card">
+                    <h3>Protection Strategies</h3>
+                    <div class="protection-tips">
+                        <h4>✅ How to Stay Safe:</h4>
+                        <ul>
+                            <li>Verify sender identity through official channels</li>
+                            <li>Hover over links to see actual destination before clicking</li>
+                            <li>Type URLs directly instead of clicking email links</li>
+                            <li>Enable two-factor authentication on all accounts</li>
+                            <li>Report suspicious emails to your IT department</li>
+                            <li>Use email filtering and anti-phishing tools</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Password Safety Section -->
+        <div class="resource-section">
+            <div class="section-header">
+                <div class="section-icon">
+                    <i class="fas fa-key"></i>
+                </div>
+                <div>
+                    <h2>Password Security</h2>
+                    <p>Create strong passwords and protect your digital identity</p>
+                </div>
+            </div>
+            
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3>Password Best Practices</h3>
+                    <h4>Create Strong Passwords:</h4>
+                    <ul>
+                        <li><strong>Length:</strong> Use at least 12-16 characters</li>
+                        <li><strong>Complexity:</strong> Mix uppercase, lowercase, numbers, and symbols</li>
+                        <li><strong>Uniqueness:</strong> Use different passwords for each account</li>
+                        <li><strong>Passphrases:</strong> Consider using memorable phrases like "Coffee!Morning!Study!2024"</li>
+                    </ul>
+                    
+                    <div class="password-examples">
+                        <h4>Examples:</h4>
+                        <p class="good-example">✅ Good: "MyDog!Loves2Run&PlayFetch"</p>
+                        <p class="bad-example">❌ Bad: "password123" or "JohnSmith1999"</p>
+                    </div>
+                </div>
+                
+                <div class="content-card">
+                    <h3>Two-Factor Authentication (2FA)</h3>
+                    <p>Add an extra layer of security to your accounts by requiring a second form of verification.</p>
+                    
+                    <h4>Types of 2FA:</h4>
+                    <ul>
+                        <li><strong>SMS Codes:</strong> Text messages with verification codes</li>
+                        <li><strong>Authenticator Apps:</strong> Google Authenticator, Authy, Microsoft Authenticator</li>
+                        <li><strong>Hardware Keys:</strong> Physical devices like YubiKey</li>
+                        <li><strong>Biometrics:</strong> Fingerprint or facial recognition</li>
+                    </ul>
+                </div>
+                
+                <div class="content-card">
+                    <h3>Password Managers</h3>
+                    <p>Use tools to generate and store unique passwords safely.</p>
+                    
+                    <h4>Popular Options:</h4>
+                    <ul>
+                        <li>Bitwarden (free and open-source)</li>
+                        <li>1Password</li>
+                        <li>LastPass</li>
+                        <li>Dashlane</li>
+                    </ul>
+                    
+                    <h4>Benefits:</h4>
+                    <ul>
+                        <li>Generate complex, unique passwords</li>
+                        <li>Auto-fill login forms securely</li>
+                        <li>Store passwords encrypted</li>
+                        <li>Sync across devices</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Malware Section -->
+        <div class="resource-section">
+            <div class="section-header">
+                <div class="section-icon">
+                    <i class="fas fa-bug"></i>
+                </div>
+                <div>
+                    <h2>Malware Protection</h2>
+                    <p>Understand and defend against malicious software</p>
+                </div>
+            </div>
+            
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3>Types of Malware</h3>
+                    <ul>
+                        <li><strong>Viruses:</strong> Self-replicating programs that infect files</li>
+                        <li><strong>Worms:</strong> Spread across networks without user interaction</li>
+                        <li><strong>Trojan Horses:</strong> Disguised as legitimate software</li>
+                        <li><strong>Ransomware:</strong> Encrypts files and demands payment</li>
+                        <li><strong>Spyware:</strong> Secretly monitors and collects information</li>
+                        <li><strong>Adware:</strong> Displays unwanted advertisements</li>
+                    </ul>
+                </div>
+                
+                <div class="content-card">
+                    <h3>Signs of Infection</h3>
+                    <div class="warning-signs">
+                        <h4>🚨 Watch for these symptoms:</h4>
+                        <ul>
+                            <li>Computer running slowly or crashing frequently</li>
+                            <li>Unexpected pop-up advertisements</li>
+                            <li>New programs or toolbars you didn't install</li>
+                            <li>Homepage or search engine changed without permission</li>
+                            <li>Files missing or encrypted</li>
+                            <li>Unusual network activity</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="content-card">
+                    <h3>Prevention & Removal</h3>
+                    <div class="protection-tips">
+                        <h4>Prevention:</h4>
+                        <ul>
+                            <li>Keep OS and software updated</li>
+                            <li>Use reputable antivirus software</li>
+                            <li>Avoid suspicious downloads and emails</li>
+                            <li>Enable firewall protection</li>
+                            <li>Regular system backups</li>
+                        </ul>
+                        
+                        <h4>If Infected:</h4>
+                        <ul>
+                            <li>Disconnect from internet immediately</li>
+                            <li>Run full system scan with updated antivirus</li>
+                            <li>Use specialized removal tools (Malwarebytes, etc.)</li>
+                            <li>Restore from clean backup if necessary</li>
+                            <li>Change all passwords after cleaning</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Social Engineering Section -->
+        <div class="resource-section">
+            <div class="section-header">
+                <div class="section-icon">
+                    <i class="fas fa-user-secret"></i>
+                </div>
+                <div>
+                    <h2>Social Engineering Awareness</h2>
+                    <p>Recognize and resist manipulation tactics</p>
+                </div>
+            </div>
+            
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3>Common Techniques</h3>
+                    <ul>
+                        <li><strong>Pretexting:</strong> Creating fake scenarios to extract information</li>
+                        <li><strong>Baiting:</strong> Offering something enticing to trigger action</li>
+                        <li><strong>Quid Pro Quo:</strong> Promising benefits in exchange for information</li>
+                        <li><strong>Tailgating:</strong> Following someone into restricted areas</li>
+                        <li><strong>Authority:</strong> Impersonating figures of authority</li>
+                        <li><strong>Urgency:</strong> Creating false time pressure</li>
+                    </ul>
+                </div>
+                
+                <div class="content-card">
+                    <h3>Student-Specific Scenarios</h3>
+                    <div class="scenario-examples">
+                        <h4>Real Examples:</h4>
+                        <ul>
+                            <li>Someone calls claiming to be from IT support needing your login to "fix" your account</li>
+                            <li>Fake friend requests from attractive people you don't know</li>
+                            <li>Emails claiming you won a scholarship but need to provide personal details</li>
+                            <li>Calls pretending to be from financial aid asking to "verify" information</li>
+                            <li>Free USB drives left around campus with malware</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="content-card">
+                    <h3>Defense Strategies</h3>
+                    <div class="protection-tips">
+                        <h4>How to Protect Yourself:</h4>
+                        <ul>
+                            <li>Verify identity through official channels</li>
+                            <li>Be skeptical of unsolicited contact</li>
+                            <li>Never give personal information over phone/email</li>
+                            <li>Question urgent or high-pressure requests</li>
+                            <li>Trust your instincts if something feels wrong</li>
+                            <li>Report suspicious activity to authorities</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- General Online Safety Section -->
+        <div class="resource-section">
+            <div class="section-header">
+                <div class="section-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div>
+                    <h2>General Online Safety</h2>
+                    <p>Essential tips for safe browsing and digital hygiene</p>
+                </div>
+            </div>
+            
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3>Safe Browsing Habits</h3>
+                    <ul>
+                        <li>Look for HTTPS (lock icon) on websites before entering sensitive data</li>
+                        <li>Keep browsers updated with latest security patches</li>
+                        <li>Use ad blockers to reduce malicious advertisement exposure</li>
+                        <li>Be cautious with downloads from unfamiliar websites</li>
+                        <li>Avoid clicking suspicious pop-ups or warnings</li>
+                        <li>Log out of accounts when using shared computers</li>
+                    </ul>
+                </div>
+                
+                <div class="content-card">
+                    <h3>Privacy Settings</h3>
+                    <h4>Social Media Privacy:</h4>
+                    <ul>
+                        <li>Review and adjust privacy settings regularly</li>
+                        <li>Limit who can see your posts and personal information</li>
+                        <li>Be selective about friend/connection requests</li>
+                        <li>Avoid posting location information in real-time</li>
+                        <li>Think before posting - content can be permanent</li>
+                    </ul>
+                </div>
+                
+                <div class="content-card">
+                    <h3>Digital Footprint Management</h3>
+                    <div class="protection-tips">
+                        <h4>Manage Your Online Presence:</h4>
+                        <ul>
+                            <li>Google yourself regularly to see what's public</li>
+                            <li>Clean up old social media posts and photos</li>
+                            <li>Be mindful of what you share and with whom</li>
+                            <li>Use privacy-focused search engines (DuckDuckGo)</li>
+                            <li>Consider the long-term impact of online activities</li>
+                            <li>Regularly review app permissions on devices</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- External Resources Section -->
+        <div class="resource-section">
+            <div class="section-header">
+                <div class="section-icon">
+                    <i class="fas fa-external-link-alt"></i>
+                </div>
+                <div>
+                    <h2>Additional Resources</h2>
+                    <p>Trusted external sources for continued learning</p>
+                </div>
+            </div>
+            
+            <div class="external-resources">
+                {% if resources %}
+                    {% for category, resource_list in resources.items() %}
+                    <div class="resource-category">
+                        <h3>{{ category }}</h3>
+                        <div class="resource-links">
+                            {% for resource in resource_list %}
+                            <div class="resource-link">
+                                <a href="{{ resource.url }}" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    {{ resource.title }}
+                                </a>
+                                <p>{{ resource.description }}</p>
+                            </div>
+                            {% endfor %}
+                        </div>
+                    </div>
+                    {% endfor %}
+                {% else %}
+                    <p>Resources are being loaded...</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

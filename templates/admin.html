@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Cybersecurity Awareness</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="admin-container">
+        <header class="admin-header">
+            <h1><i class="fas fa-shield-alt"></i> Admin Dashboard</h1>
+            <div class="admin-nav">
+                <a href="{{ url_for('index') }}" class="btn btn-outline">
+                    <i class="fas fa-home"></i> Back to Site
+                </a>
+                <a href="{{ url_for('admin_logout') }}" class="btn btn-danger">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </a>
+            </div>
+        </header>
+        
+        <main class="admin-main">
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <i class="fas fa-comments"></i>
+                    <h3>{{ feedback|length }}</h3>
+                    <p>Total Messages</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-calendar-day"></i>
+                    <h3>{{ feedback|selectattr('timestamp', 'match', '.*' + (moment().format('YYYY-MM-DD') if moment else '2024')) | list | length }}</h3>
+                    <p>Today</p>
+                </div>
+            </div>
+            
+            <div class="feedback-section">
+                <h2>Recent Feedback & Messages</h2>
+                {% if feedback %}
+                <div class="feedback-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Message</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for item in feedback %}
+                            <tr>
+                                <td>{{ item[4] }}</td>
+                                <td>{{ item[1] }}</td>
+                                <td>{{ item[2] }}</td>
+                                <td class="message-cell">
+                                    <div class="message-preview">{{ item[3][:100] }}{% if item[3]|length > 100 %}...{% endif %}</div>
+                                    <div class="message-full" style="display: none;">{{ item[3] }}</div>
+                                </td>
+                                <td>
+                                    <button onclick="toggleMessage(this)" class="btn btn-small">View Full</button>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                {% else %}
+                <div class="no-feedback">
+                    <i class="fas fa-inbox"></i>
+                    <p>No feedback messages yet.</p>
+                </div>
+                {% endif %}
+            </div>
+        </main>
+    </div>
+    
+    <script>
+        function toggleMessage(button) {
+            const messageCell = button.closest('tr').querySelector('.message-cell');
+            const preview = messageCell.querySelector('.message-preview');
+            const full = messageCell.querySelector('.message-full');
+            
+            if (full.style.display === 'none') {
+                preview.style.display = 'none';
+                full.style.display = 'block';
+                button.textContent = 'Show Less';
+            } else {
+                preview.style.display = 'block';
+                full.style.display = 'none';
+                button.textContent = 'View Full';
+            }
+        }
+    </script>
+</body>
+</html>
